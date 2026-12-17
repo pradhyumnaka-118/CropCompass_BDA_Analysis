@@ -1,0 +1,8 @@
+pandas
+numpy
+pyarrow
+pyspark
+pymongo
+mongomock
+matplotlib
+jupyter

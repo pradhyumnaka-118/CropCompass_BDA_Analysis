@@ -47,7 +47,7 @@ print(f"[✓] Format 3 (JSON - Document store) generated: {json_out} ({len(json_
 root = ET.Element("apmc_market_feed")
 for idx, row in karnataka_df.head(1000).iterrows():
     mandi_elem = ET.SubElement(root, "mandi_entry", record_id=str(idx))
-    for col in df.columns[:8]:
+    for col in df.columns:
         child = ET.SubElement(mandi_elem, col)
         child.text = str(row[col])
 
